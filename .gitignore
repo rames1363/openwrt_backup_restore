@@ -1,0 +1,26 @@
+# Backup files
+*.tar.gz
+*.tar
+*.gz
+backup-*.tar.gz
+
+# Test files
+test-backup/
+*.bak
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
